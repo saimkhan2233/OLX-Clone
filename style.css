@@ -1,0 +1,15 @@
+.navi{
+    list-style: none;
+    display: inline-flex;
+    gap: 30px;
+}
+.navi li:hover{
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+}
+.m-4{
+    position: absolute;
+    left: 120px;
+    top: 180px;
+}
