@@ -12,4 +12,115 @@
     position: absolute;
     left: 120px;
     top: 180px;
+    cursor: pointer;
 }
+.container-fluid{
+    position: absolute;
+    top: -110px;
+    right: -1000px;
+    
+}
+.card1{
+    position: absolute;
+    left: 100px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+
+}
+.card2{
+     position: absolute;
+    left: 220px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+
+}
+.card3{
+  position: absolute;
+    left: 340px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+
+}
+.card4{
+  position: absolute;
+    left: 460px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+
+}
+.card5{
+  position: absolute;
+    left: 580px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card6{
+  position: absolute;
+    left: 700px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card7{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card8{
+  position: absolute;
+    left: 940px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card9{
+  position: absolute;
+    left: 1060px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card10{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card11{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card12{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card13{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+.card14{
+  position: absolute;
+    left: 820px;
+    width: 90px;
+    top: 380px;
+    cursor: pointer;
+}
+
+
